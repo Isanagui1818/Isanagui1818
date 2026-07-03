@@ -141,7 +141,7 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 
 <!-- Fila 2: Top Languages + Repo pin lado a lado -->
 <p align="center">
-  <img src="https://github-stats-extended-frontend-t08.vercel.app/api/top-langs/?username=Isanagui1818&layout=compact&theme=dark&hide_border=true" height="150" />
+  <img src="https://github-stats-extended-frontend-t08.vercel.app/api/top-langs/?username=Isanagui1818&layout=compact&theme=dark&hide_border=true&exclude_repo=reskilling_data_analytics,bcn-geodata&hide=c%23" height="150" />
   <img src="https://github-stats-extended-frontend-t08.vercel.app/api/pin/?username=Isanagui1818&repo=iberia-marketshare&theme=dark&hide_border=true" height="150" />
 </p>
 
