@@ -135,14 +135,14 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 
 <!-- Fila 1: Stats + Streak lado a lado -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Isanagui1818&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150" />
+  <img src="https://github-stats-extended-frontend-t08.vercel.app/api?username=Isanagui1818&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150" />
   <img src="https://streak-stats.demolab.com/?user=Isanagui1818&theme=dark&hide_border=true" height="150" />
 </p>
 
 <!-- Fila 2: Top Languages + Repo pin lado a lado -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Isanagui1818&layout=compact&theme=dark&hide_border=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Isanagui1818&repo=iberia-marketshare&theme=dark&hide_border=true" height="150" />
+  <img src="https://github-stats-extended-frontend-t08.vercel.app/api/top-langs/?username=Isanagui1818&layout=compact&theme=dark&hide_border=true" height="150" />
+  <img src="https://github-stats-extended-frontend-t08.vercel.app/api/pin/?username=Isanagui1818&repo=iberia-marketshare&theme=dark&hide_border=true" height="150" />
 </p>
 
 <!-- Fila 3: Gráfico de actividad completo -->
