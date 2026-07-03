@@ -1,5 +1,6 @@
-
-![Typing SVG](https://camo.githubusercontent.com/e8f2824462c9469f11c1be592b8574ae2f11dd4ed59c13fccb26a88c7aa3ba72/68747470733a2f2f726561646d652d747970696e672d7376672e6865726f6b756170702e636f6d3f666f6e743d4a6574627261696e732b6d6f6e6f2673697a653d3430266475726174696f6e3d3330303026636f6c6f723d3333464633332663656e7465723d74727565267643656e7465723d747275652677696474683d343335266c696e65733d4865792e2e2e2b5468652b576f726c643b49732b596f7572732e2e2e3b416e642e2e2e2b546869732b49733b2e2e2e2b4d792b4769746875622e3b)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=40&duration=3000&color=33FF33&center=true&vCenter=true&width=435&lines=Hey...+The+World;Is+Yours...;And...+This+Is;...+My+Github." alt="Typing SVG" />
+</p>
 
 ## 👋 Hi there! I'm Isanagui
 
@@ -19,17 +20,10 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 - ❄️ Loaded and managed data in **Snowflake**.
 - 📈 Developed a **Power BI dashboard** with custom **DAX metrics** to calculate the **KPIs** required by the client.
 
-### 🛠️ Tech Stack
+### 🚀 Featured Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
-![IICS](https://img.shields.io/badge/Informatica_IICS-FF6D00?style=flat&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_AI-D97757?style=flat&logo=anthropic&logoColor=white)
+- 📦 [**iberia-marketshare**](https://github.com/Isanagui1818/iberia-marketshare) — End-to-end data warehouse for multi-country market-share analytics (FMCG / nutrition) across Spain and Portugal, built on a medallion architecture with SQL + Power BI.
+<!-- Añade aquí tus próximos proyectos cuando los subas, p. ej. la valuación de SpaceX o el análisis de tráfico con Wireshark -->
 
 <h2 align="center">💻 Technologies</h2>
 
@@ -41,7 +35,7 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
       <img src="https://github.com/user-attachments/assets/b3fab9cc-84f0-48df-aabd-c362a7cbee0e" width="50" height="50" alt="Python" title="Python" /><br/>Python
     </td>
     <td align="center">
-      <img src="https://framalibre.org/images/logo/Rstudio.png" width="50" height="50" alt="R" title="R" /><br/>R
+      <img src="https://cdn.simpleicons.org/r/276DC3" width="50" height="50" alt="R" title="R" /><br/>R
     </td>
     <td align="center">
       <img src="https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/icons/database.svg" width="50" height="50" alt="SQL" title="SQL" /><br/>SQL
@@ -59,8 +53,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
     <td align="center">
       <img src="https://github.com/user-attachments/assets/53491a6b-52f0-421a-84bb-e6a4c6ebaee7" width="50" height="50" alt="Jupyter" title="Jupyter Notebook" /><br/>Jupyter
     </td>
-     <td align="center">
-      <img src="https://pngdownloads.wordpress.com/wp-content/uploads/2025/11/google-antigravity-logo-icon-png.jpg" width="50" height="50" alt="Jupyter" title="Google Antigravity" /><br/>Google Antigravity
+    <td align="center">
+      <img src="https://pngdownloads.wordpress.com/wp-content/uploads/2025/11/google-antigravity-logo-icon-png.jpg" width="50" height="50" alt="Google Antigravity" title="Google Antigravity" /><br/>Google Antigravity
     </td>
     <td align="center">
       <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/RStudio_logo_flat.svg/960px-RStudio_logo_flat.svg.png" width="90" height="50" alt="R Studio" title="R Studio" /><br/>R Studio
@@ -73,12 +67,12 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://toppng.com/uploads/preview/mysql-logo-png-image-11660514413jvwkcjh4av.png" width="50" height="50" alt="MySQL" title="MySQL" /><br/>MySQL
+      <img src="https://cdn.simpleicons.org/mysql/4479A1" width="50" height="50" alt="MySQL" title="MySQL" /><br/>MySQL
     </td>
     <td align="center">
-      <img src="https://www.pngfind.com/pngs/m/344-3444991_phpmyadmin-hd-png-download.png" width="50" height="50" alt="phpMyAdmin" title="phpMyAdmin" /><br/>phpMyAdmin
+      <img src="https://cdn.simpleicons.org/phpmyadmin/6C78AF" width="50" height="50" alt="phpMyAdmin" title="phpMyAdmin" /><br/>phpMyAdmin
     </td>
-      <td align="center">
+    <td align="center">
       <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/snowflake-color.png" width="50" height="50" alt="Snowflake" title="Snowflake" /><br/>Snowflake
     </td>
     <td align="center">
@@ -87,8 +81,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
     <td align="center">
       <img src="https://download.logo.wine/logo/Microsoft_Excel/Microsoft_Excel-Logo.wine.png" width="50" height="50" alt="Excel" title="Microsoft Excel" /><br/>Microsoft Excel
     </td>
-      <td align="center">
-      <img src="https://www.ibm.com/content/adobe-cms/es/es/products/instana/supported-technologies/mongodb-monitoring/jcr:content/root/table_of_contents/body/content_section_styled/content-section-body/complex_narrative/logoimage.coreimg.png/1772182284216/mongodb.png" width="50" height="50" alt="MongoDB" title="MongoDB" /><br/>MongoDB
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/mongodb/47A248" width="50" height="50" alt="MongoDB" title="MongoDB" /><br/>MongoDB
     </td>
   </tr>
 </table>
@@ -101,10 +95,10 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
       <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="50" height="50" alt="Power BI" title="Power BI" /><br/>Power BI
     </td>
     <td align="center">
-      <img src="https://e7.pngegg.com/pngimages/415/374/png-clipart-tableau-software-computer-software-logo-business-intelligence-software-business-partner-blue-angle.png" width="50" height="50" alt="Excel" title="Tableau" /><br/>Tableau
+      <img src="https://e7.pngegg.com/pngimages/415/374/png-clipart-tableau-software-computer-software-logo-business-intelligence-software-business-partner-blue-angle.png" width="50" height="50" alt="Tableau" title="Tableau" /><br/>Tableau
     </td>
-        <td align="center">
-      <img src="https://images.seeklogo.com/logo-png/45/1/streamlit-logo-png_seeklogo-458260.png" width="50" height="50" alt="Streamlit" title="Streamlit" /><br/>Streamlit
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="50" height="50" alt="Streamlit" title="Streamlit" /><br/>Streamlit
     </td>
   </tr>
 </table>
@@ -117,7 +111,20 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
       <img src="https://github.com/user-attachments/assets/6d318290-c5de-4a23-b5e0-73254268f454" width="50" height="50" alt="Canva" title="Canva" /><br/>Canva
     </td>
     <td align="center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" width="50" height="50" alt="Figma" title="Figma" /><br/>Figma
+      <img src="https://cdn.simpleicons.org/figma/F24E1E" width="50" height="50" alt="Figma" title="Figma" /><br/>Figma
+    </td>
+  </tr>
+</table>
+
+<!-- Automatización & IA -->
+<h4 align="center">🤖 Automation & AI</h4>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="50" height="50" alt="n8n" title="n8n" /><br/>n8n
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/anthropic/D97757" width="50" height="50" alt="Claude AI" title="Claude AI" /><br/>Claude AI
     </td>
   </tr>
 </table>
@@ -129,7 +136,7 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 <!-- Fila 1: Stats + Streak lado a lado -->
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Isanagui1818&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Isanagui1818&theme=dark&hide_border=true" height="150" />
+  <img src="https://streak-stats.demolab.com/?user=Isanagui1818&theme=dark&hide_border=true" height="150" />
 </p>
 
 <!-- Fila 2: Top Languages + Repo pin lado a lado -->
@@ -143,19 +150,19 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Isanagui1818&theme=react-dark&hide_border=true&area=true" />
 </p>
 
-<!-- Gráfico último año -->
+<!-- Resumen del perfil -->
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Isanagui1818&theme=github_dark" />
 </p>
-<!--
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<hr />
+
+<h3 align="center">📫 Let's connect</h3>
+
+<p align="center">
+  <a href="mailto:isanagui@protonmail.com">
+    <img src="https://img.shields.io/badge/Email-isanagui%40protonmail.com-8B89CC?style=flat&logo=protonmail&logoColor=white" alt="Email" />
+  </a>
+  <!-- Añade tu LinkedIn si quieres: -->
+  <!-- <a href="https://www.linkedin.com/in/TU-USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-Isanagui-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
+</p>
