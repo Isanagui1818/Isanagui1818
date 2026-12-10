@@ -1,0 +1,19 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: Isanagui1818
+show: [summary, about, weekly, languages]
+count:
+  private: true
+  orgs: true
+look:
+  style: dotmatrix
+  color: github
+  animations: true
+  background: none
+cards:
+  languages:
+    title: class Languages
+  about:
+    title: class About
+    headline: "*data* analyst"
+    lines:
+      - "From sociology to data engineering, with cybersecurity on the way."
