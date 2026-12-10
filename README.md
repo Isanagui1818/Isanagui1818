@@ -17,111 +17,108 @@ My path hasn't been linear — and that's exactly what makes it interesting:
 I worked as a **Data Engineer** at a data consultancy, leading a project for a client in the **pharmaceutical sector**:
 
 - 🏗️ Designed and built the **data pipeline architecture** using **IICS** (Informatica Intelligent Cloud Services).
-- ❄️ Loaded and managed data in **Snowflake**.
-- 📈 Developed a **Power BI dashboard** with custom **DAX metrics** to calculate the **KPIs** required by the client.
+- ❄️ Datos cargados y administrados en **Copo de nieve**.
+- 📈Desarrolló un **Panel de control de Power BI** con costumbre **Métricas DAX** para calcular el **KPI** requerido por el cliente.
 
-### 🚀 Featured Projects
+### 🚀 Proyectos destruidos
 
-- 📦 [**iberia-marketshare**](https://github.com/Isanagui1818/iberia-marketshare) — End-to-end market-share analytics for Spain and Portugal (FMCG / nutrition): medallion data warehouse in Snowflake SQL, star schema, a Power BI report with 86 DAX measures, and an interactive [Streamlit app](https://iberia-marketshare.streamlit.app/) with a country filter and a Spanish regional breakdown (autonomous communities and provinces). All data is synthetic and anonymized. 🚧 The Power BI regional page is in progress.
-<!-- Añade aquí tus próximos proyectos cuando los subas, p. ej. la valuación de SpaceX o el análisis de tráfico con Wireshark -->
+- 📦 [**participación en el mercado de Iberia**](https://github.com/Isanagui1818/iberia-marketshare) — Análisis de cuota de mercado de extremo a extremo para España y Portugal (FMCG / nutrición): almacén de datos de medallones en Snowflake SQL, esquema en estrella, un informe de Power BI con 86 medidas DAX y un interactivo [Aplicación Streamlit](https://iberia-marketshare.streamlit.app/) con filtro de paises y desaglose regional español (comunidades autónomas y provincias). Todos los datos son sintéticos y anónimos. 🚧 La página regional de Power BI está en progreso.
+<!-- Añade aquí tus principios proyectos cuando los subas, p. ej. la valoración de SpaceX o el análisis de tráfico con Wireshark -->
 
-<h2 align="center">💻 Technologies</h2>
+<h2 alinear="centro">💻 Tecnologías</h2>
 
 <!-- Lenguajes de programación -->
-<h4 align="center">🧑‍💻 Programming languages</h4>
-<table align="center">
+<h4 alinear="centro">🧑‍💻 Lenguajes de programación</h4>
+<tabla alinear="centro">
   <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/b3fab9cc-84f0-48df-aabd-c362a7cbee0e" width="50" height="50" alt="Python" title="Python" /><br/>Python
+    <td alinear="centro">
+      <img src="https://github.com/user-attachments/assets/b3fab9cc-84f0-48df-aabd-c362a7cbee0e" ancho="50" alta="50" alt=„Python" tipulo=„Python" /><br/>Python
     </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/r/276DC3" width="50" height="50" alt="R" title="R" /><br/>R
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/r/276DC3" ancho="50" alta="50" alt="R" tipulo="R" /><br/>R
     </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/icons/database.svg" width="50" height="50" alt="SQL" title="SQL" /><br/>SQL
+    <td alinear="centro">
+      <img src="https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/icons/database.svg" ancho="50" alta="50" alt="SQL" tipulo="SQL" /><br/>SQL
     </td>
   </tr>
-</table>
+</tabla>
 
 <!-- Entornos de desarrollo -->
-<h4 align="center">🛠️ Development environments</h4>
-<table align="center">
+<h4 alinear="centro">🛠️ Entornos de desarrollo</h4>
+<tabla alinear="centro">
   <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/b7844f3a-42e3-4469-aa87-793b78ef0781" width="50" height="50" alt="VS Code" title="VS Code" /><br/>VS Code
+    <td alinear="centro">
+      <img src="https://github.com/user-attachments/assets/b7844f3a-42e3-4469-aa87-793b78ef0781" ancho="50" alta="50" alt="Código VS" tipulo="Código VS" /><br/>Código VS
     </td>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/53491a6b-52f0-421a-84bb-e6a4c6ebaee7" width="50" height="50" alt="Jupyter" title="Jupyter Notebook" /><br/>Jupyter
+    <td alinear="centro">
+      <img src="https://github.com/user-attachments/assets/53491a6b-52f0-421a-84bb-e6a4c6ebaee7" ancho="50" alta="50" alt=„Jupyter" tipulo=„Cuaderno Jupyter" /><br/>Jupyter
     </td>
-    <td align="center">
-      <img src="https://pngdownloads.wordpress.com/wp-content/uploads/2025/11/google-antigravity-logo-icon-png.jpg" width="50" height="50" alt="Google Antigravity" title="Google Antigravity" /><br/>Google Antigravity
-    </td>
-    <td align="center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/RStudio_logo_flat.svg/960px-RStudio_logo_flat.svg.png" width="90" height="50" alt="R Studio" title="R Studio" /><br/>R Studio
-    </td>
+    <td alinear="centro">td alinear="centro">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/RStudio_logo_flat.svg/960px-RStudio_logo_flat.svg.png" ancho="90" alta="50" alt=„Estudio R" tipulo=„Estudio R" /><br/>Estudio Rimg src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/RStudio_logo_flat.svg/960px-RStudio_logo_flat.svg.png" ancho="90" alta="50" alt=„Estudio R" tipulo=„Estudio R" /><br/>Estudio R
+    </td>td>
   </tr>
-</table>
+</tabla>
 
-<!-- Bases de datos & Data Warehouse -->
-<h4 align="center">🗄️ Databases & Data Warehouse</h4>
-<table align="center">
+<!-- Bases de datos y almacén de datos -->
+<h4 alinear="centro">🗄️ Bases de datos y almacén de datos</h4>
+<tabla alinear="centro">
   <tr>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/mysql/4479A1" width="50" height="50" alt="MySQL" title="MySQL" /><br/>MySQL
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/mysql/4479A1" ancho="50" alta="50" alt=„MySQL" tipulo=„MySQL" /><br/>MySQL
     </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/phpmyadmin/6C78AF" width="50" height="50" alt="phpMyAdmin" title="phpMyAdmin" /><br/>phpMyAdmin
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/phpmyadmin/6C78AF" ancho="50" alta="50" alt=„phpMiAdministrador" tipulo=„phpMyAdmin" /><br/>phpMiAdministrador
     </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/snowflake-color.png" width="50" height="50" alt="Snowflake" title="Snowflake" /><br/>Snowflake
+    <td alinear="centro">
+      <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/snowflake-color.png" ancho="50" alta="50" alt=„Copo de nieve" tipulo=„Copo de nieve" /><br/>Copo de nieve
     </td>
-    <td align="center">
-      <img src="https://images.g2crowd.com/uploads/product/image/2bb31cddcd2305ee07557f89fc878eba/informatica-cloud-mass-ingestion.jpg" width="50" height="50" alt="Informatica" title="IICS Informatica" /><br/>IICS
+    <td alinear="centro">
+      <img src="https://images.g2crowd.com/uploads/product/image/2bb31cddcd2305ee07557f89fc878eba/informatica-cloud-mass-ingestion.jpg" ancho="50" alta="50" alt=„Informática" tipulo=„IICS Informatica" /><br/>IICS
     </td>
-    <td align="center">
-      <img src="https://download.logo.wine/logo/Microsoft_Excel/Microsoft_Excel-Logo.wine.png" width="50" height="50" alt="Excel" title="Microsoft Excel" /><br/>Microsoft Excel
+    <td alinear="centro">
+      <img src="https://download.logo.wine/logo/Microsoft_Excel/Microsoft_Excel-Logo.wine.png" ancho="50" alta="50" alt="Excel" tipulo=„Microsoft Excel" /><br/>Microsoft Excel
     </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/mongodb/47A248" width="50" height="50" alt="MongoDB" title="MongoDB" /><br/>MongoDB
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/mongodb/47A248" ancho="50" alta="50" alt=„MongoDB" tipulo=„MongoDB" /><br/>Base de datos Mongo
     </td>
   </tr>
-</table>
+</tabla>
 
-<!-- Business Intelligence & Visualización -->
-<h4 align="center">📊 Business Intelligence & Visualization</h4>
-<table align="center">
+<!-- Inteligencia de negocios y visualización -->
+<h4 alinear="centro">📊 Inteligencia de negocios y visualización</h4>
+<tabla alinear="centro">
   <tr>
-    <td align="center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="50" height="50" alt="Power BI" title="Power BI" /><br/>Power BI
+    <td alinear="centro">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" ancho="50" alta="50" alt=„Potencia BI" tipulo=„Power BI" /><br/>Energía BI
     </td>
-    <td align="center">
-      <img src="https://e7.pngegg.com/pngimages/415/374/png-clipart-tableau-software-computer-software-logo-business-intelligence-software-business-partner-blue-angle.png" width="50" height="50" alt="Tableau" title="Tableau" /><br/>Tableau
+    <td alinear="centro">
+      <img src="https://e7.pngegg.com/pngimages/415/374/png-clipart-tableau-software-computer-software-logo-business-intelligence-software-business-partner-blue-angle.png" ancho="50" altura="50" alt=„Tableau" título=„Tableau" /><br/>Tableau
     </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="50" height="50" alt="Streamlit" title="Streamlit" /><br/>Streamlit
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" ancho="50" altura="50" alt=„Streamlit" título=„Streamlit" /><br/>Streamlit
     </td>
   </tr>
-</table>
+</tabla>
 
 <!-- Diseño -->
-<h4 align="center">🎨 Design</h4>
-<table align="center">
+<h4 alinear="centro">🎨 Diseño</h4>
+<tabla alinear="centro">
   <tr>
-    <td align="center">
-      <img src="https://github.com/user-attachments/assets/6d318290-c5de-4a23-b5e0-73254268f454" width="50" height="50" alt="Canva" title="Canva" /><br/>Canva
+    <td alinear="centro">
+      <img src="https://github.com/user-attachments/assets/6d318290-c5de-4a23-b5e0-73254268f454" ancho="50" altura="50" alt="Canva" título="Canva" /><br/>Canva
     </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/figma/F24E1E" width="50" height="50" alt="Figma" title="Figma" /><br/>Figma
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/figma/F24E1E" ancho="50" altura="50" alt=„Figma" título=„Figma" /><br/>Figma
     </td>
   </tr>
-</table>
+</tabla>
 
-<!-- Automatización & IA -->
-<h4 align="center">🤖 Automation & AI</h4>
-<table align="center">
+<!-- Automatización e IA -->
+<h4 alinear="centro">🤖 Automatización e IA</h4>
+<tabla alinear="centro">
   <tr>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="50" height="50" alt="n8n" title="n8n" /><br/>n8n
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/n8n/EA4B71" ancho="50" altura="50" alt="n8n" título="n8n" /><br/>n8n
     </td>
     <td align="center">
       <img src="https://cdn.simpleicons.org/anthropic/D97757" width="50" height="50" alt="Claude AI" title="Claude AI" /><br/>Claude AI
