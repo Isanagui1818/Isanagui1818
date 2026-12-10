@@ -12,7 +12,7 @@ look:
 cards:
   languages:
     title: class Languages
-    hide: [HTML, Shell]   # not languages I write
+    hide: [HTML, Shell, Stata]   # not languages I write
   about:
     title: class About
     headline: "*data* analyst"
