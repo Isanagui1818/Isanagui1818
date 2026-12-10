@@ -22,7 +22,7 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 
 ### 🚀 Featured Projects
 
-- 📦 [**iberia-marketshare**](https://github.com/Isanagui1818/iberia-marketshare) — End-to-end data warehouse for market-share analytics (FMCG / nutrition) across Spain and Portugal: medallion architecture in Snowflake SQL and dashboards on synthetic data already live in [Streamlit](https://iberia-marketshare.streamlit.app/) and [Evidence](https://isanagui1818.github.io/iberia-marketshare/), with a country filter across every page. 🚧 Still under active development — Power BI and Looker Studio dashboards coming next.
+- 📦 [**iberia-marketshare**](https://github.com/Isanagui1818/iberia-marketshare) — End-to-end market-share analytics for Spain and Portugal (FMCG / nutrition): medallion data warehouse in Snowflake SQL, star schema, a Power BI report with 86 DAX measures, and an interactive [Streamlit app](https://iberia-marketshare.streamlit.app/) with a country filter and a Spanish regional breakdown (autonomous communities and provinces). All data is synthetic and anonymized. 🚧 The Power BI regional page is in progress.
 <!-- Añade aquí tus próximos proyectos cuando los subas, p. ej. la valuación de SpaceX o el análisis de tráfico con Wireshark -->
 
 <h2 align="center">💻 Technologies</h2>
