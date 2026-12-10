@@ -130,26 +130,36 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 
 <h2 align="center"> 💻 GitHub Stats</h2>
 
-<!-- Fila 1: Stats + Streak lado a lado -->
+<!-- Tarjetas dot-matrix (github-cool-readme, rama cards) -->
 <p align="center">
-  <img src="https://github-stats-extended-frontend-t08.vercel.app/api?username=Isanagui1818&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150" />
-  <img src="https://streak-stats.demolab.com/?user=Isanagui1818&theme=dark&hide_border=true" height="150" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/summary-dark.svg">
+    <img src="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/summary-light.svg" width="400" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/about-dark.svg">
+    <img src="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/about-light.svg" width="400" alt="About">
+  </picture>
 </p>
 
-<!-- Fila 2: Top Languages + Repo pin lado a lado -->
 <p align="center">
-  <img src="https://github-stats-extended-frontend-t08.vercel.app/api/top-langs/?username=Isanagui1818&layout=compact&theme=dark&hide_border=true&exclude_repo=reskilling_data_analytics,bcn-geodata&hide=c%23" height="150" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/weekly-dark.svg">
+    <img src="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/languages-light.svg" width="400" alt="Most used languages">
+  </picture>
+</p>
+
+<!-- Repo pin + gráfico de actividad -->
+<p align="center">
   <img src="https://github-stats-extended-frontend-t08.vercel.app/api/pin/?username=Isanagui1818&repo=iberia-marketshare&theme=dark&hide_border=true" height="150" />
 </p>
 
-<!-- Fila 3: Gráfico de actividad completo -->
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Isanagui1818&theme=react-dark&hide_border=true&area=true" />
-</p>
-
-<!-- Resumen del perfil -->
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Isanagui1818&theme=github_dark" />
 </p>
 
 <hr />
