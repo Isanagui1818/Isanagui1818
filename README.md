@@ -111,6 +111,19 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </tr>
 </table>
 
+<!-- Control de versiones -->
+<h4 align="center">🌿 Control de versiones</h4>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/git/F05032" width="50" height="50" alt="Git" title="Git" /><br/>Git
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/github/6E7681" width="50" height="50" alt="GitHub" title="GitHub" /><br/>GitHub
+    </td>
+  </tr>
+</table>
+
 <!-- También he usado -->
 <h4 align="center">🧪 También he usado</h4>
 <table align="center">
