@@ -1,63 +1,63 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=40&duration=3000&color=33FF33&center=true&vCenter=true&width=435&lines=Hey...+The+World;Is+Yours...;And...+This+Is;...+My+Github." alt="Typing SVG" />
+<p alinear="centro">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=40&duration=3000&color=33FF33&center=true&vCenter=true&width=435&lines=Hey...+The+World;Is+Yours...;And...+This+Is;...+My+Github." alt=„Escribiendo SVG" />
 </p>
 
-## 👋 Hi there! I'm Isanagui
+## 👋¡Hola! Yo soy Isanagui
 
-🎓 Sociology graduate, data analyst by passion, and cybersecurity enthusiast on a continuous learning journey.
+🎓 Licenciado en Sociología, analista de datos por paso y entusiasta de la ciberseguridad en un viaje de aprendizaje continuo.
 
-My path hasn't been linear — and that's exactly what makes it interesting:
+Mi camino no ha sido lineal — y eso es exactamente lo que lo hace interesante:
 
-- 📚 I hold a degree in **Sociology**, where I built strong analytical thinking and an understanding of human behavior.
-- 📊 I transitioned into the data world by studying **Data Analysis**, learning to turn raw information into actionable insights.
-- 🔐 Currently diving into the world of **Cybersecurity**.
+- 📚 Tengo un título en **Sociología**, donde construí un fuerte pensamiento analítico y una comprensión del comportamiento humano.
+- 📊 Hice la transición al mundo de los datos estudiando **Análisis de datos**, representar una conversación información sin proceso en información procesable.
+- 🔐 Actualmente me estoy sumergiendo en el mundo de **Ciberseguridad**.
 
-### 💼 Professional Experience
+### 💼 Experiencia profesional
 
-**Compensa Capital Humano** (Grupo Howden) · *Database Technician* · Jul 2026 – Present
+**Compensa Capital Humano** (Grupo Howden) · *Técnico de bases de datos* 
 
-- 🔍 **Data validation & quality:** audited client databases before ingestion, checking structure and format requirements, integrity controls, and detecting duplicates, nulls, and inconsistencies.
-- ⚙️ **Ingestion & automation:** designed semi-automated ingestion and update processes for the company's proprietary software, reducing manual workload and error risk.
-- 🔗 **Data integration & reconciliation:** matched client databases against the internal database using Excel (XLOOKUP), building a composite primary key where no unique identifier existed to detect existing records and onboard new ones.
-- 🤝 **Client issue management:** reported data quality errors in received files and coordinated corrections before loading.
+- 🔍 **Validación y calidad de datos:** auditó las bases de datos de los clientes antes de la ingesta, verificando los requisitos de estructura y formato, los controles de integración y detectando duplicados, valores nulos e inconsistencias.
+- ⚙️ **Ingestión y automatización:** enfermedad procesos de ingesta y actualización semiautomáticos para el software propietario de la empresa, reducido la carga de trabajo manual y el riesgo de errores.
+- 🔗 **Integración y conciliación de datos:** comparado las bases de datos de los clientes con la base de datos interna utilizando Excel (XLOOKUP), creando una clave principal compuesta donde no existe un identificador único para detectar registros existentes e incorporar otros nuevos.
+- 🤝 **Gestión de problemas del cliente:** informó errores de calidad de datos en los archivos recibidos y coordinó correcciones antes de cargarlos.
 
-**Propelling Tech** · *Data Analyst* · Sep 2025 – May 2026
+**Tecnología de propulsión** · *Analista de datos* 
 
-- 📊 **BI & dimensional modeling:** built logical models (Star and Snowflake schemas) and executive Power BI dashboards with advanced DAX measures.
-- 🧭 **Client delivery:** owned the end-to-end development of a client control panel, following the roadmap, prioritizing tasks, and aligning data initiatives with business goals across multiple areas.
-- 🛡️ **Data governance & quality:** implemented MDM to keep master entities (customers, products) consistent and reliable.
-- 🔧 **Data engineering (ETL/ELT):** designed and ran incremental load and data-cleansing pipelines with Informatica Cloud (IICS), Snowflake, and SQL, reducing processing time.
-- 🤖 **Automation & AI:** implemented AI agents with Claude (Anthropic) through prompt engineering to automate technical documentation.
+- 📊 **BI y modelado dimensional:** construyó modelos lógicos (esquemas Star y Snowflake) y paneles ejecutivos de Power BI con medidas DAX avanzadas.
+- 🧭 **Entrega al cliente:** fue propietario del desarrollo integral de un panel de control de clientes, seguido la hoja de ruta, priorizando tareas y alineando iniciativas de datos con objetivos comerciales en múltiples áreas.
+- 🛡️ **Gobernanza y calidad de datos:** implementó MDM para mantener las entradas maestras (clientes, productos) consistentes y confiables.
+- 🔧 **Ingeniería de datos (ETL/ELT):** enfermedad y ejecución canales incrementales de carga y limpieza de datos con Informatica Cloud (IICS), Snowflake y SQL, reduciendo el tiempo de proceso.
+- 🤖 **Automatización e IA:** implementó agentes de IA con Claude (Anthropic) a través de ingeniería rápida para automatizar la documentación técnica.
 
-### 🚀 Featured Projects
+### 🚀 Proyectos destruidos
 
-- 📦 [**Iberia Market Share**](https://github.com/Isanagui1818/iberia-marketshare) — End-to-end market share analysis for Spain and Portugal (FMCG / nutrition): medallion data warehouse in Snowflake SQL, star schema, a Power BI report with 86 DAX measures, and an interactive [Streamlit app](https://iberia-marketshare.streamlit.app/) with a country filter and regional breakdown for Spain (autonomous communities and provinces). All data is synthetic and anonymized. 🚧 The Power BI regional page is in progress.
-<!-- Add your other projects here when you upload them, e.g. the SpaceX valuation or the traffic analysis with Wireshark -->
+- 📦 [**Cuota de mercado de Iberia**](https://github.com/Isanagui1818/iberia-marketshare) — Análisis de cuota de mercado de extremo a extremo para España y Portugal (FMCG / nutrición): almacén de datos de medallones en Snowflake SQL, esquema en estrella, un informe de Power BI con 86 medidas DAX y un interactivo [Aplicación Streamlit](https://iberia-marketshare.streamlit.app/) con filtro de paises y desglose regional para España (comunidades autónomas y provincias). Todos los datos son sintéticos y anónimos. 🚧 La página regional de Power BI está en progreso.
+<!-- Agrega tus otros proyectos aquí cuando los subas, por ejemplo, la valoración de SpaceX o el análisis de tráfico con Wireshark -->
 
-<h2 align="center">💻 Technologies</h2>
+<h2 alinear="centro">💻 Tecnologías</h2>
 
-<!-- Programming languages -->
-<h4 align="center">🧑‍💻 Programming languages</h4>
-<table align="center">
+<!-- Lenguajes de programación -->
+<h4 alinear="centro">🧑‍💻 Lenguajes de programación</h4>
+<tabla alinear="centro">
   <tr>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/python/3776AB" width="50" height="50" alt="Python" title="Python" /><br/>Python
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/python/3776AB" ancho="50" alta="50" alt=„Python" tipulo=„Python" /><br/>Python
     </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/r/276DC3" width="50" height="50" alt="R" title="R" /><br/>R
+    <td alinear="centro">
+      <img src="https://cdn.simpleicons.org/r/276DC3" ancho="50" alta="50" alt="R" tipulo="R" /><br/>R
     </td>
-    <td align="center">
-      <img src="assets/icons/sql.svg" width="50" height="50" alt="SQL" title="SQL" /><br/>SQL
+    <td alinear="centro">
+      <img src="activos/iconos/sql.svg" ancho="50" alta="50" alt="SQL" tipulo="SQL" /><br/>SQL
     </td>
   </tr>
-</table>
+</tabla>
 
-<!-- Development environments -->
-<h4 align="center">🛠️ Development environments</h4>
-<table align="center">
+<!-- Entornos de desarrollo -->
+<h4 alinear="centro">🛠️ Entornos de desarrollo</h4>
+<tabla alinear="centro">
   <tr>
-    <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="50" height="50" alt="VS Code" title="VS Code" /><br/>VS Code
+    <td alinear="centro">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" ancho="50" alta="50" alt="Código VS" tipulo="Código VS" /><br/>Código VS
     </td>
     <td align="center">
       <img src="https://cdn.simpleicons.org/jupyter/F37626" width="50" height="50" alt="Jupyter" title="Jupyter" /><br/>Jupyter
