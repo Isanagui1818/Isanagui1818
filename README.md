@@ -17,18 +17,18 @@ My path hasn't been linear — and that's exactly what makes it interesting:
 I worked as a **Data Engineer** at a data consultancy, leading a project for a client in the **pharmaceutical sector**:
 
 - 🏗️ Designed and built the **data pipeline architecture** using **IICS** (Informatica Intelligent Cloud Services).
-- ❄️ Datos cargados y administrados en **Copo de nieve**.
-- 📈Desarrolló un **Panel de control de Power BI** con costumbre **Métricas DAX** para calcular el **KPI** requerido por el cliente.
+- ❄️ Loaded and managed data in **Snowflake**.
+- 📈 Developed a **Power BI dashboard** with custom **DAX measures** to calculate the **KPI** required by the client.
 
-### 🚀 Proyectos destruidos
+### 🚀 Featured Projects
 
-- 📦 [**participación en el mercado de Iberia**](https://github.com/Isanagui1818/iberia-marketshare) — Análisis de cuota de mercado de extremo a extremo para España y Portugal (FMCG / nutrición): almacén de datos de medallones en Snowflake SQL, esquema en estrella, un informe de Power BI con 86 medidas DAX y un interactivo [Aplicación Streamlit](https://iberia-marketshare.streamlit.app/) con filtro de paises y desaglose regional español (comunidades autónomas y provincias). Todos los datos son sintéticos y anónimos. 🚧 La página regional de Power BI está en progreso.
-<!-- Añade aquí tus principios proyectos cuando los subas, p. ej. la valoración de SpaceX o el análisis de tráfico con Wireshark -->
+- 📦 [**Iberia Market Share**](https://github.com/Isanagui1818/iberia-marketshare) — End-to-end market share analysis for Spain and Portugal (FMCG / nutrition): medallion data warehouse in Snowflake SQL, star schema, a Power BI report with 86 DAX measures, and an interactive [Streamlit app](https://iberia-marketshare.streamlit.app/) with a country filter and regional breakdown for Spain (autonomous communities and provinces). All data is synthetic and anonymized. 🚧 The Power BI regional page is in progress.
+<!-- Add your other projects here when you upload them, e.g. the SpaceX valuation or the traffic analysis with Wireshark -->
 
-<h2 align="center">💻 Tecnologías</h2>
+<h2 align="center">💻 Technologies</h2>
 
-<!-- Lenguajes de programación -->
-<h4 align="center">🧑‍💻 Lenguajes de programación</h4>
+<!-- Programming languages -->
+<h4 align="center">🧑‍💻 Programming languages</h4>
 <table align="center">
   <tr>
     <td align="center">
@@ -43,8 +43,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </tr>
 </table>
 
-<!-- Entornos de desarrollo -->
-<h4 align="center">🛠️ Entornos de desarrollo</h4>
+<!-- Development environments -->
+<h4 align="center">🛠️ Development environments</h4>
 <table align="center">
   <tr>
     <td align="center">
@@ -59,8 +59,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </tr>
 </table>
 
-<!-- Bases de datos y almacén de datos -->
-<h4 align="center">🗄️ Bases de datos y almacén de datos</h4>
+<!-- Databases & data warehousing -->
+<h4 align="center">🗄️ Databases & data warehousing</h4>
 <table align="center">
   <tr>
     <td align="center">
@@ -78,8 +78,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </tr>
 </table>
 
-<!-- Inteligencia de negocios y visualización -->
-<h4 align="center">📊 Inteligencia de negocios y visualización</h4>
+<!-- Business intelligence & visualization -->
+<h4 align="center">📊 Business intelligence & visualization</h4>
 <table align="center">
   <tr>
     <td align="center">
@@ -88,8 +88,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </tr>
 </table>
 
-<!-- Diseño -->
-<h4 align="center">🎨 Diseño</h4>
+<!-- Design -->
+<h4 align="center">🎨 Design</h4>
 <table align="center">
   <tr>
     <td align="center">
@@ -101,8 +101,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </tr>
 </table>
 
-<!-- Automatización e IA -->
-<h4 align="center">🤖 Automatización e IA</h4>
+<!-- Automation & AI -->
+<h4 align="center">🤖 Automation & AI</h4>
 <table align="center">
   <tr>
     <td align="center">
@@ -111,8 +111,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </tr>
 </table>
 
-<!-- Control de versiones -->
-<h4 align="center">🌿 Control de versiones</h4>
+<!-- Version control -->
+<h4 align="center">🌿 Version control</h4>
 <table align="center">
   <tr>
     <td align="center">
@@ -124,8 +124,8 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </tr>
 </table>
 
-<!-- También he usado -->
-<h4 align="center">🧪 También he usado</h4>
+<!-- Also used -->
+<h4 align="center">🧪 Also used</h4>
 <table align="center">
   <tr>
     <td align="center">
@@ -150,7 +150,7 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 
 <h2 align="center"> 💻 GitHub Stats</h2>
 
-<!-- Tarjetas dot-matrix (github-cool-readme, rama cards) -->
+<!-- Dot-matrix cards (github-cool-readme, cards branch) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Isanagui1818/Isanagui1818/cards/summary-dark.svg">
@@ -173,7 +173,7 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   </picture>
 </p>
 
-<!-- Repo pin + gráfico de actividad -->
+<!-- Repo pin + activity graph -->
 <p align="center">
   <img src="https://github-stats-extended-frontend-t08.vercel.app/api/pin/?username=Isanagui1818&repo=iberia-marketshare&theme=dark&hide_border=true" height="150" />
 </p>
@@ -190,6 +190,6 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
   <a href="mailto:isanagui@protonmail.com">
     <img src="https://img.shields.io/badge/Email-isanagui%40protonmail.com-8B89CC?style=flat&logo=protonmail&logoColor=white" alt="Email" />
   </a>
-  <!-- Añade tu LinkedIn si quieres: -->
+  <!-- Add your LinkedIn if you want: -->
   <!-- <a href="https://www.linkedin.com/in/TU-USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-Isanagui-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
 </p>
