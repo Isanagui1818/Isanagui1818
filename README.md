@@ -14,11 +14,20 @@ My path hasn't been linear — and that's exactly what makes it interesting:
 
 ### 💼 Professional Experience
 
-I worked as a **Data Engineer** at a data consultancy, leading a project for a client in the **pharmaceutical sector**:
+**Compensa Capital Humano** (Grupo Howden) · *Database Technician* · Jul 2026 – Present
 
-- 🏗️ Designed and built the **data pipeline architecture** using **IICS** (Informatica Intelligent Cloud Services).
-- ❄️ Loaded and managed data in **Snowflake**.
-- 📈 Developed a **Power BI dashboard** with custom **DAX measures** to calculate the **KPI** required by the client.
+- 🔍 **Data validation & quality:** audited client databases before ingestion, checking structure and format requirements, integrity controls, and detecting duplicates, nulls, and inconsistencies.
+- ⚙️ **Ingestion & automation:** designed semi-automated ingestion and update processes for the company's proprietary software, reducing manual workload and error risk.
+- 🔗 **Data integration & reconciliation:** matched client databases against the internal database using Excel (XLOOKUP), building a composite primary key where no unique identifier existed to detect existing records and onboard new ones.
+- 🤝 **Client issue management:** reported data quality errors in received files and coordinated corrections before loading.
+
+**Propelling Tech** · *Data Analyst* · Sep 2025 – May 2026
+
+- 📊 **BI & dimensional modeling:** built logical models (Star and Snowflake schemas) and executive Power BI dashboards with advanced DAX measures.
+- 🧭 **Client delivery:** owned the end-to-end development of a client control panel, following the roadmap, prioritizing tasks, and aligning data initiatives with business goals across multiple areas.
+- 🛡️ **Data governance & quality:** implemented MDM to keep master entities (customers, products) consistent and reliable.
+- 🔧 **Data engineering (ETL/ELT):** designed and ran incremental load and data-cleansing pipelines with Informatica Cloud (IICS), Snowflake, and SQL, reducing processing time.
+- 🤖 **Automation & AI:** implemented AI agents with Claude (Anthropic) through prompt engineering to automate technical documentation.
 
 ### 🚀 Featured Projects
 
