@@ -32,13 +32,13 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/b3fab9cc-84f0-48df-aabd-c362a7cbee0e" width="50" height="50" alt="Python" title="Python" /><br/>Python
+      <img src="https://cdn.simpleicons.org/python/3776AB" width="50" height="50" alt="Python" title="Python" /><br/>Python
     </td>
     <td align="center">
       <img src="https://cdn.simpleicons.org/r/276DC3" width="50" height="50" alt="R" title="R" /><br/>R
     </td>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/icons/database.svg" width="50" height="50" alt="SQL" title="SQL" /><br/>SQL
+      <img src="assets/icons/sql.svg" width="50" height="50" alt="SQL" title="SQL" /><br/>SQL
     </td>
   </tr>
 </table>
@@ -48,13 +48,13 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/b7844f3a-42e3-4469-aa87-793b78ef0781" width="50" height="50" alt="VS Code" title="VS Code" /><br/>VS Code
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="50" height="50" alt="VS Code" title="VS Code" /><br/>VS Code
     </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/53491a6b-52f0-421a-84bb-e6a4c6ebaee7" width="50" height="50" alt="Jupyter" title="Jupyter" /><br/>Jupyter
+      <img src="https://cdn.simpleicons.org/jupyter/F37626" width="50" height="50" alt="Jupyter" title="Jupyter" /><br/>Jupyter
     </td>
     <td align="center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/RStudio_logo_flat.svg/960px-RStudio_logo_flat.svg.png" width="90" height="50" alt="RStudio" title="RStudio" /><br/>RStudio
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rstudio/rstudio-original.svg" width="50" height="50" alt="RStudio" title="RStudio" /><br/>RStudio
     </td>
   </tr>
 </table>
@@ -67,19 +67,13 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
       <img src="https://cdn.simpleicons.org/mysql/4479A1" width="50" height="50" alt="MySQL" title="MySQL" /><br/>MySQL
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/phpmyadmin/6C78AF" width="50" height="50" alt="phpMyAdmin" title="phpMyAdmin" /><br/>phpMyAdmin
+      <img src="https://cdn.simpleicons.org/snowflake/29B5E8" width="50" height="50" alt="Snowflake" title="Snowflake" /><br/>Snowflake
     </td>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/lobehub/lobe-icons/refs/heads/master/packages/static-png/light/snowflake-color.png" width="50" height="50" alt="Snowflake" title="Snowflake" /><br/>Snowflake
+      <img src="assets/icons/iics.svg" width="50" height="50" alt="IICS" title="IICS" /><br/>IICS
     </td>
     <td align="center">
-      <img src="https://images.g2crowd.com/uploads/product/image/2bb31cddcd2305ee07557f89fc878eba/informatica-cloud-mass-ingestion.jpg" width="50" height="50" alt="IICS" title="IICS" /><br/>IICS
-    </td>
-    <td align="center">
-      <img src="https://download.logo.wine/logo/Microsoft_Excel/Microsoft_Excel-Logo.wine.png" width="50" height="50" alt="Microsoft Excel" title="Microsoft Excel" /><br/>Microsoft Excel
-    </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/mongodb/47A248" width="50" height="50" alt="MongoDB" title="MongoDB" /><br/>MongoDB
+      <img src="assets/icons/excel.svg" width="50" height="50" alt="Microsoft Excel" title="Microsoft Excel" /><br/>Microsoft Excel
     </td>
   </tr>
 </table>
@@ -89,13 +83,7 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="50" height="50" alt="Power BI" title="Power BI" /><br/>Power BI
-    </td>
-    <td align="center">
-      <img src="https://e7.pngegg.com/pngimages/415/374/png-clipart-tableau-software-computer-software-logo-business-intelligence-software-business-partner-blue-angle.png" width="50" height="50" alt="Tableau" title="Tableau" /><br/>Tableau
-    </td>
-    <td align="center">
-      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="50" height="50" alt="Streamlit" title="Streamlit" /><br/>Streamlit
+      <img src="assets/icons/powerbi.svg" width="50" height="50" alt="Power BI" title="Power BI" /><br/>Power BI
     </td>
   </tr>
 </table>
@@ -105,7 +93,7 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/6d318290-c5de-4a23-b5e0-73254268f454" width="50" height="50" alt="Canva" title="Canva" /><br/>Canva
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" width="50" height="50" alt="Canva" title="Canva" /><br/>Canva
     </td>
     <td align="center">
       <img src="https://cdn.simpleicons.org/figma/F24E1E" width="50" height="50" alt="Figma" title="Figma" /><br/>Figma
@@ -118,10 +106,29 @@ I worked as a **Data Engineer** at a data consultancy, leading a project for a c
 <table align="center">
   <tr>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="50" height="50" alt="n8n" title="n8n" /><br/>n8n
+      <img src="https://cdn.simpleicons.org/anthropic/D97757" width="50" height="50" alt="Claude AI" title="Claude AI" /><br/>Claude AI
+    </td>
+  </tr>
+</table>
+
+<!-- También he usado -->
+<h4 align="center">🧪 También he usado</h4>
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/phpmyadmin/6C78AF" width="50" height="50" alt="phpMyAdmin" title="phpMyAdmin" /><br/>phpMyAdmin
     </td>
     <td align="center">
-      <img src="https://cdn.simpleicons.org/anthropic/D97757" width="50" height="50" alt="Claude AI" title="Claude AI" /><br/>Claude AI
+      <img src="https://cdn.simpleicons.org/mongodb/47A248" width="50" height="50" alt="MongoDB" title="MongoDB" /><br/>MongoDB
+    </td>
+    <td align="center">
+      <img src="assets/icons/tableau.svg" width="50" height="50" alt="Tableau" title="Tableau" /><br/>Tableau
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="50" height="50" alt="Streamlit" title="Streamlit" /><br/>Streamlit
+    </td>
+    <td align="center">
+      <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="50" height="50" alt="n8n" title="n8n" /><br/>n8n
     </td>
   </tr>
 </table>
